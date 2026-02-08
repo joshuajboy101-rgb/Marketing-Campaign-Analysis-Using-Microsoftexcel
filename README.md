@@ -23,11 +23,12 @@ and invalid records were removed. Key performance indicators such as impressions
 and ROI were calculated using DAX to enable dynamic analysis.
 # Dashboard Analysis and Insights
 
-<img width="877" height="527" alt="Screenshot (49)" src="https://github.com/user-attachments/assets/418cdd6f-8e77-4ddb-ad2e-9eb96167eff8" />
+<img width="877" height="527" alt="Screenshot (49)" src="https://github.com/user-attachments/assets/f8d8f592-fb9a-445b-942b-201ddad774ca" />
 
+# KEY FINDINGS
 # Overall Performance
-The dashboard shows 44,557,842 total impressions, 4,405,030 clicks, 3,562,712 conversions, total acquisition cost of $2.5 billion,
-and overall ROI of 497%. This indicates strong overall performance but also highlights the need to focus spending on the most efficient campaigns.
+The dashboard shows 44,557,842 total impressions, 4,405,0303 clicks, 3,562,712 conversions, total acquisition cost of $2.5 billion,
+and overall ROI of #497%. This indicates strong overall performance but also highlights the need to focus spending on the most efficient campaigns.
 # Campaign Duration
 Campaigns running for 30 to 45 days show the best balance between cost and ROI.
 While 60-day campaigns have slightly lower costs, they generate weaker returns, indicating diminishing performance over longer duration.
